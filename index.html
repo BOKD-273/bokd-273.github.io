@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)https://htmledit.squarefree.com/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NFLS BC Academy Drama Society</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Arial,Helvetica,sans-serif;line-height:1.6;color:#333;background:linear-gradient(135deg,#f5f7fa 0%,#e4edf5 100%);background-attachment:fixed}
+  .container{max-width:1200px;margin:0 auto;padding:0 20px}
+  header{background:linear-gradient(135deg,#2c3e50 0%,#1a2530 100%);color:white;padding:2rem 0;text-align:center;position:relative;overflow:hidden}
+  header::before{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(circle at 10% 20%,rgba(255,255,255,.1) 0%,transparent 20%),radial-gradient(circle at 90% 80%,rgba(255,255,255,.1) 0%,transparent 20%);pointer-events:none}
+  .logo{font-size:3rem;margin-bottom:.5rem;animation:fadeIn 1s ease-in;position:relative;z-index:1}
+  .tagline{font-size:1.2rem;font-style:italic;position:relative;z-index:1}
+  nav{background:rgba(44,62,80,.95);padding:1rem 0;position:sticky;top:0;z-index:100;box-shadow:0 2px 10px rgba(0,0,0,.1);backdrop-filter:blur(10px)}
+  nav ul{list-style:none;display:flex;justify-content:center;flex-wrap:wrap}nav li{margin:0 1.5rem}nav a{color:white;text-decoration:none;font-weight:500;transition:all .3s ease;padding:.5rem 0;position:relative}nav a:hover{color:#e74c3c}nav a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:#e74c3c;transition:width .3s ease}nav a:hover::after{width:100%}
+  section{padding:3rem 0;margin-bottom:2rem;background:rgba(255,255,255,.85);border-radius:15px;box-shadow:0 8px 32px rgba(31,38,135,.1);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.5);transition:transform .3s ease,box-shadow .3s ease}section:hover{transform:translateY(-5px);box-shadow:0 12px 40px rgba(31,38,135,.15)}
+  h1,h2{color:#2c3e50;margin-bottom:1.5rem;text-align:center;position:relative;display:inline-block;left:50%;transform:translateX(-50%)}h1::after,h2::after{content:'🎭';position:absolute;right:-40px;top:50%;transform:translateY(-50%);font-size:1.5rem;animation:pulse 2s infinite}h1{font-size:2.5rem}h2{font-size:2rem;margin-bottom:2rem}
+  .intro{text-align:center;font-size:1.1rem;margin-bottom:2rem;max-width:800px;margin-left:auto;margin-right:auto;padding:0 20px}
+  .highlights{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem;margin-top:2rem}
+  .highlight-card{background:rgba(255,255,255,.9);padding:1.8rem;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,.05);transition:all .3s ease;border-top:3px solid #e74c3c;position:relative;overflow:hidden}.highlight-card:hover{transform:translateY(-8px);box-shadow:0 12px 25px rgba(0,0,0,.1)}.highlight-card::before{content:'';position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,#e74c3c,#3498db);opacity:0;transition:opacity .3s ease}.highlight-card:hover::before{opacity:1}.highlight-card h3{color:#2c3e50;margin-bottom:1rem;font-size:1.3rem}.highlight-card p{color:#555;line-height:1.7}
+  .plays-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;margin-top:2rem}.play-card{background:rgba(255,255,255,.9);color:#333;padding:1.8rem;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,.05);transition:all .3s ease;position:relative;overflow:hidden;border:1px solid rgba(231,76,60,.1)}.play-card:hover{transform:translateY(-8px);box-shadow:0 12px 25px rgba(0,0,0,.1);border-color:rgba(231,76,60,.3)}.play-card h3{font-size:1.4rem;margin-bottom:.8rem;color:#2c3e50}.play-card p{color:#555;line-height:1.6}
+  .leaders{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem;margin-top:2rem}.leader-card{background:rgba(255,255,255,.9);padding:1.8rem;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,.05);text-align:center;transition:all .3s ease;position:relative;overflow:hidden}.leader-card:hover{transform:translateY(-8px);box-shadow:0 12px 25px rgba(0,0,0,.1)}.leader-card::before{content:'';position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,#3498db,#e74c3c);opacity:0;transition:opacity .3s ease}.leader-card:hover::before{opacity:1}.leader-card h3{color:#2c3e50;margin-bottom:1.2rem;font-size:1.3rem}.leader-card p{color:#555;margin:.5rem 0}.year{font-weight:bold;color:#e74c3c;font-size:1.1rem}
+  footer{background:linear-gradient(135deg,#2c3e50 0%,#1a2530 100%);color:white;text-align:center;padding:2rem 0;margin-top:3rem;position:relative;overflow:hidden}footer::before{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(circle at 10% 20%,rgba(255,255,255,.1) 0%,transparent 20%),radial-gradient(circle at 90% 80%,rgba(255,255,255,.1) 0%,transparent 20%);pointer-events:none}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}@keyframes pulse{0%,100%{transform:translateY(-50%) scale(1)}50%{transform:translateY(-50%) scale(1.2)}}
+  @media(max-width:768px){.logo{font-size:2rem}nav ul{flex-direction:column;align-items:center}nav li{margin:.5rem 0}h1{font-size:2rem}h2{font-size:1.5rem}section{padding:2rem 0}.highlights,.plays-grid,.leaders{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="container"><div class="logo">🎭 DRAMA SOCIETY</div><p class="tagline">"Create. Act. Inspire."</p><p class="tagline">NFLS BC Academy 2025</p></div></header>
+
+<nav><div class="container"><ul><li><a href="https://htmledit.squarefree.com/#intro">Intro</a></li><li><a href="https://htmledit.squarefree.com/#past">Past Works</a></li><li><a href="https://htmledit.squarefree.com/#mini-plays">Mini Plays</a></li><li><a href="https://htmledit.squarefree.com/#full-plays">Full-length Plays</a></li><li><a href="https://htmledit.squarefree.com/#leaders">Team</a></li><li><a href="https://htmledit.squarefree.com/#join">Join Us</a></li></ul></div></nav>
+
+<main class="container">
+  <section id="intro" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;"><h1>Step into the World of Theatre</h1><div class="intro"><p>Welcome to the NFLS BC Academy Drama Society—where creativity meets the stage.</p><p>Perform, improvise, write, or work behind the scenes. All skill levels are welcome.</p><p>Semester 1: several 15-minute mini plays (total 1 hour)<br>Semester 2: full-length play (1 hour)</p></div>
+    <div class="highlights"><div class="highlight-card"><h3>🎭 Perform</h3><p>Show your talent and live different lives on stage</p></div><div class="highlight-card"><h3>🎨 Create</h3><p>From script-writing to props, every step is a creative challenge</p></div><div class="highlight-card"><h3>🤝 Teamwork</h3><p>Make amazing stage pieces with like-minded friends</p></div><div class="highlight-card"><h3>🌟 Skills</h3><p>Gain confidence, creativity, teamwork &amp; storytelling skills</p></div></div>
+  </section>
+
+  <section id="past" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;"><h2>Past Productions</h2><div class="plays-grid">
+    <div class="play-card"><h3>2022-2023 S2</h3><p>The Addams Family</p></div>
+    <div class="play-card"><h3>2023-2024 S2</h3><p>Little Shop of Horrors</p></div>
+    <div class="play-card"><h3>2024-2025 S2</h3><p>The Great Gatsby</p></div>
+  </div></section>
+
+  <section id="mini-plays" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;"><h2>Mini-Play Season</h2><div class="plays-grid">
+    <div class="play-card"><h3>2023-2024 S1</h3><p>Little Women<br>Broken Girls<br>LOVE<br>Disney-themed series</p></div>
+    <div class="play-card"><h3>2024-2025 S1</h3><p>Pirates of the Caribbean<br>Maleficent<br>Frozen<br>Moana</p></div>
+    <div class="play-card"><h3>Coming Soon</h3><p>The Greatest Showman<br>Corpse Bride<br>...and more chosen by YOU!</p></div>
+  </div></section>
+
+  <section id="full-plays" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;"><h2>Full-length Plays</h2><div class="plays-grid">
+    <div class="play-card"><h3>🎬 Professional Production</h3><p>Every Semester 2 students create a full-length play from script to stage</p></div>
+    <div class="play-card"><h3>🎭 Stage Experience</h3><p>Professional-level process, advanced acting skills &amp; real stage experience</p></div>
+    <div class="play-card"><h3>🎨 Backstage Crafts</h3><p>Props, set, lights &amp; sound—learn every side of theatre making</p></div>
+  </div></section>
+
+  <section id="leaders" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;"><h2>Our Team</h2><div class="leaders">
+    <div class="leader-card"><h3>Advisor</h3><p><strong>Mr. Pizano</strong></p><p>Faculty Sponsor</p></div>
+    <div class="leader-card"><h3>2024-2025 Student Heads</h3><p><strong>Teri Wu, William Wang, Joyce Ma</strong></p><p class="year">Student Leaders</p></div>
+    <div class="leader-card"><h3>2024-2025 Directors</h3><p><strong>Daemon Cheng</strong></p><p class="year">Chief Director</p></div>
+    <div class="leader-card"><h3>2024-2026 Backstage</h3><p><strong>Anna Xu</strong></p><p class="year">Backstage Leader</p></div>
+    <div class="leader-card"><h3>2025-2026 New Board</h3><p><strong>Jena Zhou, William Wang, Joyce Ma</strong></p><p class="year">Incoming Student Leaders</p></div>
+  </div></section>
+
+  <section id="join" style="opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s;"><h2>Join Us</h2><div class="intro"><p>🌟 <strong>All students are welcome!</strong></p><p>New members get a special surprise.</p><p>Whoever you are, whatever your skill, there's a role for you.</p></div>
+    <div class="highlights"><div class="highlight-card"><h3>🎭 Perform</h3><p>Act on stage and shine in the spotlight</p></div><div class="highlight-card"><h3>✍️ Write</h3><p>Create original stories for the stage</p></div><div class="highlight-card"><h3>🎨 Craft</h3><p>Build props &amp; sets with your own hands</p></div><div class="highlight-card"><h3>🎬 Tech</h3><p>Run lights, sound, stage management—every role matters</p></div></div>
+  </section>
+</main>
+
+<footer><div class="container"><p>© 2025 NFLS BC Academy Drama Society</p><p>🎭 Create. Act. Inspire. 🎭</p></div></footer>
+
+<script>
+// smooth scroll
+document.querySelectorAll('nav a').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();const t=document.querySelector(a.getAttribute('href'));if(t)t.scrollIntoView({behavior:'smooth',block:'start'})})});
+// scroll animations
+const o=new IntersectionObserver((e)=>{e.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='translateY(0)'}})},{threshold:.1,rootMargin:'0px 0px -50px 0px'});
+document.querySelectorAll('section').forEach(s=>{s.style.opacity='0';s.style.transform='translateY(30px)';s.style.transition='opacity .6s ease, transform .6s ease';o.observe(s)});
+// nav bg on scroll
+let l=0;window.addEventListener('scroll',()=>{const c=window.pageYOffset;const n=document.querySelector('nav');n.style.background=c>100?'rgba(44,62,80,.98)':'rgba(44,62,80,.95)';l=c});
+// card hover
+document.querySelectorAll('.highlight-card, .play-card, .leader-card').forEach(c=>{c.addEventListener('mouseenter',()=>c.style.transform='translateY(-10px) scale(1.02)');c.addEventListener('mouseleave',()=>c.style.transform='translateY(0) scale(1)')});
+</script>
+
+</body></html>
